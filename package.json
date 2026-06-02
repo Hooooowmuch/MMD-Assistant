@@ -1,0 +1,35 @@
+{
+  "name": "mmd-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "ammo.js": "^0.0.10",
+    "cannon-es": "^0.20.0",
+    "mmd-parser": "^1.0.4",
+    "next": "15.3.3",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "reze-engine": "^0.15.1",
+    "three": "^0.179.1",
+    "three-stdlib": "^2.36.1",
+    "zod": "3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@types/three": "^0.184.1",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^9",
+    "eslint-config-next": "15.3.3",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5"
+  }
+}
